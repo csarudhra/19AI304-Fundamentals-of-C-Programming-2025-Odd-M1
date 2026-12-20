@@ -45,14 +45,8 @@ int main()
     return 0;
 }
 # Output:
-Integer literal = 10
-Size of integer = 4 bytes
-Float literal = 3.140000
-Size of float = 4 bytes
-Character literal = A
-Size of character = 4 bytes
-String literal = Hello C
-Size of string = 8 bytes
+<img width="1916" height="716" alt="image" src="https://github.com/user-attachments/assets/a290ebdb-b0e2-4121-bdcb-b409977a6934" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -96,8 +90,8 @@ int main()
     return 0;
 }
 # Output:
-Macro constant PI = 3.141590
-Constant variable DAYS = 7
+<img width="1915" height="912" alt="image" src="https://github.com/user-attachments/assets/41bff7a5-9469-40dd-96fe-d0b9edf9f2d3" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -138,10 +132,8 @@ int main()
     return 0;
 }
 # Output:
-Integer value = 10
-Float value = 25.500000
-Double value = 123.456789
-Character value = A
+<img width="1917" height="907" alt="image" src="https://github.com/user-attachments/assets/d49b4dd2-b696-4007-a30c-f3a029746120" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -217,23 +209,8 @@ int main()
     return 0;
 }
 # Output:
-Enter two integers: 10 2
+<img width="1917" height="912" alt="image" src="https://github.com/user-attachments/assets/671d589c-eb45-44a2-b508-9f4e4f911665" />
 
-Arithmetic Operations:
-Addition = 12
-Subtraction = 8
-Multiplication = 20
-Division = 5
-Remainder = 0
-
-Bitwise Operations:
-AND = 2
-OR = 10
-XOR = 8
-Left Shift = 40
-Right Shift = 2
-NOT of a = -11
-NOT of b = -3
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -297,8 +274,8 @@ int main()
     return 0;
 }
 # Output:
-Enter a character: A
-Vowel
+<img width="1887" height="900" alt="image" src="https://github.com/user-attachments/assets/e61b5556-28a4-4be3-a132-65e73f4b75f1" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
